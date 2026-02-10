@@ -1,0 +1,1833 @@
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:jar UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+
+> Configure project :
+********************************************************************************
+
+WARNING: Setting `newArchEnabled=false` in your `gradle.properties` file is not
+supported anymore since React Native 0.82.
+
+You can remove the line from your `gradle.properties` file.
+
+The application will run with the New Architecture enabled by default.
+
+********************************************************************************
+
+
+> Configure project :react-native-video
+Kotlin version is correct: 2.1.20
+AndroidX version is correct: 1.9.3
+useExoplayerIMA: false
+useExoplayerSmoothStreaming: true
+useExoplayerDash: true
+useExoplayerHls: true
+useExoplayerRtsp: false
+buildFromSource: false
+
+> Task :app:generateAutolinkingNewArchitectureFiles UP-TO-DATE
+> Task :app:generateAutolinkingPackageList UP-TO-DATE
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :app:generateReactNativeEntryPoint UP-TO-DATE
+> Task :react-native-async-storage_async-storage:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-async-storage_async-storage:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-async-storage_async-storage:preBuild UP-TO-DATE
+> Task :react-native-safe-area-context:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-safe-area-context:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-safe-area-context:preBuild UP-TO-DATE
+> Task :react-native-screens:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-screens:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-screens:preBuild UP-TO-DATE
+> Task :react-native-svg:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-svg:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-svg:preBuild UP-TO-DATE
+> Task :react-native-video:preBuild UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-async-storage_async-storage:preDebugBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-safe-area-context:preDebugBuild UP-TO-DATE
+> Task :react-native-safe-area-context:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-screens:preDebugBuild UP-TO-DATE
+> Task :react-native-screens:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-svg:preDebugBuild UP-TO-DATE
+> Task :react-native-svg:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-video:preDebugBuild UP-TO-DATE
+> Task :react-native-video:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :react-native-async-storage_async-storage:generateDebugResValues UP-TO-DATE
+> Task :react-native-async-storage_async-storage:generateDebugResources UP-TO-DATE
+> Task :react-native-async-storage_async-storage:packageDebugResources UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugResValues UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugResources UP-TO-DATE
+> Task :react-native-safe-area-context:packageDebugResources UP-TO-DATE
+> Task :react-native-screens:generateDebugResValues UP-TO-DATE
+> Task :react-native-screens:generateDebugResources UP-TO-DATE
+> Task :react-native-screens:packageDebugResources UP-TO-DATE
+> Task :react-native-svg:generateDebugResValues UP-TO-DATE
+> Task :react-native-svg:generateDebugResources UP-TO-DATE
+> Task :react-native-svg:packageDebugResources UP-TO-DATE
+> Task :react-native-video:generateDebugResValues UP-TO-DATE
+> Task :react-native-video:generateDebugResources UP-TO-DATE
+> Task :react-native-video:packageDebugResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-async-storage_async-storage:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-async-storage_async-storage:processDebugManifest UP-TO-DATE
+> Task :react-native-safe-area-context:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-safe-area-context:processDebugManifest UP-TO-DATE
+> Task :react-native-screens:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-screens:processDebugManifest UP-TO-DATE
+> Task :react-native-svg:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-svg:processDebugManifest UP-TO-DATE
+> Task :react-native-video:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-video:processDebugManifest UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :react-native-async-storage_async-storage:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-async-storage_async-storage:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-async-storage_async-storage:generateDebugRFile UP-TO-DATE
+> Task :react-native-safe-area-context:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-safe-area-context:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugRFile UP-TO-DATE
+> Task :react-native-screens:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-screens:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-screens:generateDebugRFile UP-TO-DATE
+> Task :react-native-svg:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-svg:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-svg:generateDebugRFile UP-TO-DATE
+> Task :react-native-video:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-video:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-video:generateDebugRFile UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :react-native-async-storage_async-storage:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-async-storage_async-storage:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-async-storage_async-storage:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-async-storage_async-storage:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-safe-area-context:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-safe-area-context:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-safe-area-context:compileDebugKotlin UP-TO-DATE
+> Task :react-native-safe-area-context:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-safe-area-context:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-safe-area-context:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-screens:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-screens:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-screens:compileDebugKotlin UP-TO-DATE
+> Task :react-native-screens:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-screens:compileDebugJavaWithJavac
+> Task :react-native-svg:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-svg:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-screens:bundleLibCompileToJarDebug
+
+> Task :react-native-svg:compileDebugJavaWithJavac
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:89: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGCircleManagerInterface;
+                                      ^
+  symbol:   class RNSVGCircleManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:91: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGClipPathManagerInterface;
+                                      ^
+  symbol:   class RNSVGClipPathManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:93: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGDefsManagerInterface;
+                                      ^
+  symbol:   class RNSVGDefsManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:95: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGEllipseManagerInterface;
+                                      ^
+  symbol:   class RNSVGEllipseManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:97: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeBlendManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeBlendManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:99: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeColorMatrixManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeColorMatrixManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:101: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeCompositeManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeCompositeManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:103: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeFloodManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeFloodManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:105: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeGaussianBlurManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeGaussianBlurManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:107: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeMergeManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeMergeManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:109: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeOffsetManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeOffsetManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:111: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFilterManagerInterface;
+                                      ^
+  symbol:   class RNSVGFilterManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:113: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGForeignObjectManagerInterface;
+                                      ^
+  symbol:   class RNSVGForeignObjectManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:115: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGGroupManagerInterface;
+                                      ^
+  symbol:   class RNSVGGroupManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:117: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGImageManagerInterface;
+                                      ^
+  symbol:   class RNSVGImageManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:119: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGLineManagerInterface;
+                                      ^
+  symbol:   class RNSVGLineManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:121: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGLinearGradientManagerInterface;
+                                      ^
+  symbol:   class RNSVGLinearGradientManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:123: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGMarkerManagerInterface;
+                                      ^
+  symbol:   class RNSVGMarkerManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:125: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGMaskManagerInterface;
+                                      ^
+  symbol:   class RNSVGMaskManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:127: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGPathManagerInterface;
+                                      ^
+  symbol:   class RNSVGPathManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:129: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGPatternManagerInterface;
+                                      ^
+  symbol:   class RNSVGPatternManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:131: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGRadialGradientManagerInterface;
+                                      ^
+  symbol:   class RNSVGRadialGradientManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:133: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGRectManagerInterface;
+                                      ^
+  symbol:   class RNSVGRectManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:135: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGSymbolManagerInterface;
+                                      ^
+  symbol:   class RNSVGSymbolManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:139: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGTextManagerInterface;
+                                      ^
+  symbol:   class RNSVGTextManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:141: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGTextPathManagerInterface;
+                                      ^
+  symbol:   class RNSVGTextPathManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:643: error: cannot find symbol
+      implements RNSVGGroupManagerInterface<GroupView> {
+                 ^
+  symbol:   class RNSVGGroupManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:653: error: cannot find symbol
+      implements RNSVGPathManagerInterface<PathView> {
+                 ^
+  symbol:   class RNSVGPathManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:738: error: cannot find symbol
+      implements RNSVGTextManagerInterface<TextView> {
+                 ^
+  symbol:   class RNSVGTextManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:773: error: cannot find symbol
+      implements RNSVGTextPathManagerInterface<TextPathView> {
+                 ^
+  symbol:   class RNSVGTextPathManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:823: error: cannot find symbol
+      implements RNSVGImageManagerInterface<ImageView> {
+                 ^
+  symbol:   class RNSVGImageManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:874: error: cannot find symbol
+      implements RNSVGCircleManagerInterface<CircleView> {
+                 ^
+  symbol:   class RNSVGCircleManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:899: error: cannot find symbol
+      implements RNSVGEllipseManagerInterface<EllipseView> {
+                 ^
+  symbol:   class RNSVGEllipseManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:929: error: cannot find symbol
+      implements RNSVGLineManagerInterface<LineView> {
+                 ^
+  symbol:   class RNSVGLineManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:960: error: cannot find symbol
+      implements RNSVGRectManagerInterface<RectView> {
+                 ^
+  symbol:   class RNSVGRectManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1001: error: cannot find symbol
+      implements RNSVGClipPathManagerInterface<ClipPathView> {
+                 ^
+  symbol:   class RNSVGClipPathManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1011: error: cannot find symbol
+      implements RNSVGDefsManagerInterface<DefsView> {
+                 ^
+  symbol:   class RNSVGDefsManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1058: error: cannot find symbol
+      implements RNSVGSymbolManagerInterface<SymbolView> {
+                 ^
+  symbol:   class RNSVGSymbolManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1098: error: cannot find symbol
+      implements RNSVGPatternManagerInterface<PatternView> {
+                 ^
+  symbol:   class RNSVGPatternManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1173: error: cannot find symbol
+      implements RNSVGMaskManagerInterface<MaskView> {
+                 ^
+  symbol:   class RNSVGMaskManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1218: error: cannot find symbol
+      implements RNSVGForeignObjectManagerInterface<ForeignObjectView> {
+                 ^
+  symbol:   class RNSVGForeignObjectManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1248: error: cannot find symbol
+      implements RNSVGMarkerManagerInterface<MarkerView> {
+                 ^
+  symbol:   class RNSVGMarkerManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1318: error: cannot find symbol
+      implements RNSVGLinearGradientManagerInterface<LinearGradientView> {
+                 ^
+  symbol:   class RNSVGLinearGradientManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1364: error: cannot find symbol
+      implements RNSVGRadialGradientManagerInterface<RadialGradientView> {
+                 ^
+  symbol:   class RNSVGRadialGradientManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1420: error: cannot find symbol
+      implements RNSVGFilterManagerInterface<FilterView> {
+                 ^
+  symbol:   class RNSVGFilterManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1491: error: cannot find symbol
+      implements RNSVGFeBlendManagerInterface<FeBlendView> {
+                 ^
+  symbol:   class RNSVGFeBlendManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1516: error: cannot find symbol
+      implements RNSVGFeColorMatrixManagerInterface<FeColorMatrixView> {
+                 ^
+  symbol:   class RNSVGFeColorMatrixManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1541: error: cannot find symbol
+      implements RNSVGFeCompositeManagerInterface<FeCompositeView> {
+                 ^
+  symbol:   class RNSVGFeCompositeManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1586: error: cannot find symbol
+      implements RNSVGFeFloodManagerInterface<FeFloodView> {
+                 ^
+  symbol:   class RNSVGFeFloodManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1610: error: cannot find symbol
+      implements RNSVGFeGaussianBlurManagerInterface<FeGaussianBlurView> {
+                 ^
+  symbol:   class RNSVGFeGaussianBlurManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1640: error: cannot find symbol
+      implements RNSVGFeMergeManagerInterface<FeMergeView> {
+                 ^
+  symbol:   class RNSVGFeMergeManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1655: error: cannot find symbol
+      implements RNSVGFeOffsetManagerInterface<FeOffsetView> {
+                 ^
+  symbol:   class RNSVGFeOffsetManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:25: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGSvgViewAndroidManagerInterface;
+                                      ^
+  symbol:   class RNSVGSvgViewAndroidManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:39: error: cannot find symbol
+    implements RNSVGSvgViewAndroidManagerInterface<SvgView> {
+               ^
+  symbol: class RNSVGSvgViewAndroidManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGCircleManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGCircleManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGCircleManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+  symbol: class RNSVGCircleManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGClipPathManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGClipPathManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGClipPathManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                     ^
+  symbol: class RNSVGClipPathManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGDefsManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGDefsManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGDefsManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                 ^
+  symbol: class RNSVGDefsManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGEllipseManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGEllipseManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGEllipseManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                    ^
+  symbol: class RNSVGEllipseManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeBlendManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGFeBlendManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeBlendManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                    ^
+  symbol: class RNSVGFeBlendManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeColorMatrixManagerDelegate.java:21: error: cannot find symbol
+public class RNSVGFeColorMatrixManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeColorMatrixManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                          ^
+  symbol: class RNSVGFeColorMatrixManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeCompositeManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGFeCompositeManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeCompositeManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                        ^
+  symbol: class RNSVGFeCompositeManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeFloodManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGFeFloodManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeFloodManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                    ^
+  symbol: class RNSVGFeFloodManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeGaussianBlurManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGFeGaussianBlurManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeGaussianBlurManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                           ^
+  symbol: class RNSVGFeGaussianBlurManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeMergeManagerDelegate.java:21: error: cannot find symbol
+public class RNSVGFeMergeManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeMergeManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                    ^
+  symbol: class RNSVGFeMergeManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeOffsetManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGFeOffsetManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeOffsetManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                     ^
+  symbol: class RNSVGFeOffsetManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFilterManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGFilterManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFilterManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+  symbol: class RNSVGFilterManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGForeignObjectManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGForeignObjectManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGForeignObjectManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                          ^
+  symbol: class RNSVGForeignObjectManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGGroupManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGGroupManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGGroupManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                  ^
+  symbol: class RNSVGGroupManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGImageManagerDelegate.java:23: error: cannot find symbol
+public class RNSVGImageManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGImageManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                  ^
+  symbol: class RNSVGImageManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGLinearGradientManagerDelegate.java:21: error: cannot find symbol
+public class RNSVGLinearGradientManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGLinearGradientManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                           ^
+  symbol: class RNSVGLinearGradientManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGLineManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGLineManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGLineManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                 ^
+  symbol: class RNSVGLineManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGMarkerManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGMarkerManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGMarkerManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+  symbol: class RNSVGMarkerManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGMaskManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGMaskManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGMaskManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                 ^
+  symbol: class RNSVGMaskManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGPathManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGPathManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGPathManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                 ^
+  symbol: class RNSVGPathManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGPatternManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGPatternManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGPatternManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                    ^
+  symbol: class RNSVGPatternManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGRadialGradientManagerDelegate.java:21: error: cannot find symbol
+public class RNSVGRadialGradientManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGRadialGradientManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                           ^
+  symbol: class RNSVGRadialGradientManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGRectManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGRectManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGRectManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                 ^
+  symbol: class RNSVGRectManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGSvgViewAndroidManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGSvgViewAndroidManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGSvgViewAndroidManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                           ^
+  symbol: class RNSVGSvgViewAndroidManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGSymbolManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGSymbolManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGSymbolManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+  symbol: class RNSVGSymbolManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGTextManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGTextManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGTextManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                 ^
+  symbol: class RNSVGTextManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGTextPathManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGTextPathManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGTextPathManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                     ^
+  symbol: class RNSVGTextPathManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:801: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:103: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:109: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:115: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:121: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:127: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:143: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:149: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:169: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:174: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:179: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:184: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:189: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:194: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:199: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:204: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:209: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:214: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:219: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+100 errors
+
+> Task :react-native-svg:compileDebugJavaWithJavac FAILED
+
+[Incubating] Problems report is available at: file:///C:/DESARROLLOS_NUEVOS/FyttsaTV-APK/FyttsaTV/android/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':react-native-svg:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:89: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGCircleManagerInterface;
+                                        ^
+    symbol:   class RNSVGCircleManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:91: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGClipPathManagerInterface;
+                                        ^
+    symbol:   class RNSVGClipPathManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:93: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGDefsManagerInterface;
+                                        ^
+    symbol:   class RNSVGDefsManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:95: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGEllipseManagerInterface;
+                                        ^
+    symbol:   class RNSVGEllipseManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:97: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGFeBlendManagerInterface;
+                                        ^
+    symbol:   class RNSVGFeBlendManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:99: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGFeColorMatrixManagerInterface;
+                                        ^
+    symbol:   class RNSVGFeColorMatrixManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:101: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGFeCompositeManagerInterface;
+                                        ^
+    symbol:   class RNSVGFeCompositeManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:103: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGFeFloodManagerInterface;
+                                        ^
+    symbol:   class RNSVGFeFloodManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:105: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGFeGaussianBlurManagerInterface;
+                                        ^
+    symbol:   class RNSVGFeGaussianBlurManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:107: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGFeMergeManagerInterface;
+                                        ^
+    symbol:   class RNSVGFeMergeManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:109: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGFeOffsetManagerInterface;
+                                        ^
+    symbol:   class RNSVGFeOffsetManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:111: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGFilterManagerInterface;
+                                        ^
+    symbol:   class RNSVGFilterManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:113: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGForeignObjectManagerInterface;
+                                        ^
+    symbol:   class RNSVGForeignObjectManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:115: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGGroupManagerInterface;
+                                        ^
+    symbol:   class RNSVGGroupManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:117: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGImageManagerInterface;
+                                        ^
+    symbol:   class RNSVGImageManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:119: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGLineManagerInterface;
+                                        ^
+    symbol:   class RNSVGLineManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:121: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGLinearGradientManagerInterface;
+                                        ^
+    symbol:   class RNSVGLinearGradientManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:123: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGMarkerManagerInterface;
+                                        ^
+    symbol:   class RNSVGMarkerManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:125: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGMaskManagerInterface;
+                                        ^
+    symbol:   class RNSVGMaskManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:127: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGPathManagerInterface;
+                                        ^
+    symbol:   class RNSVGPathManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:129: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGPatternManagerInterface;
+                                        ^
+    symbol:   class RNSVGPatternManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:131: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGRadialGradientManagerInterface;
+                                        ^
+    symbol:   class RNSVGRadialGradientManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:133: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGRectManagerInterface;
+                                        ^
+    symbol:   class RNSVGRectManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:135: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGSymbolManagerInterface;
+                                        ^
+    symbol:   class RNSVGSymbolManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:139: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGTextManagerInterface;
+                                        ^
+    symbol:   class RNSVGTextManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:141: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGTextPathManagerInterface;
+                                        ^
+    symbol:   class RNSVGTextPathManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:643: error: cannot find symbol
+        implements RNSVGGroupManagerInterface<GroupView> {
+                   ^
+    symbol:   class RNSVGGroupManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:653: error: cannot find symbol
+        implements RNSVGPathManagerInterface<PathView> {
+                   ^
+    symbol:   class RNSVGPathManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:738: error: cannot find symbol
+        implements RNSVGTextManagerInterface<TextView> {
+                   ^
+    symbol:   class RNSVGTextManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:773: error: cannot find symbol
+        implements RNSVGTextPathManagerInterface<TextPathView> {
+                   ^
+    symbol:   class RNSVGTextPathManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:823: error: cannot find symbol
+        implements RNSVGImageManagerInterface<ImageView> {
+                   ^
+    symbol:   class RNSVGImageManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:874: error: cannot find symbol
+        implements RNSVGCircleManagerInterface<CircleView> {
+                   ^
+    symbol:   class RNSVGCircleManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:899: error: cannot find symbol
+        implements RNSVGEllipseManagerInterface<EllipseView> {
+                   ^
+    symbol:   class RNSVGEllipseManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:929: error: cannot find symbol
+        implements RNSVGLineManagerInterface<LineView> {
+                   ^
+    symbol:   class RNSVGLineManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:960: error: cannot find symbol
+        implements RNSVGRectManagerInterface<RectView> {
+                   ^
+    symbol:   class RNSVGRectManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1001: error: cannot find symbol
+        implements RNSVGClipPathManagerInterface<ClipPathView> {
+                   ^
+    symbol:   class RNSVGClipPathManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1011: error: cannot find symbol
+        implements RNSVGDefsManagerInterface<DefsView> {
+                   ^
+    symbol:   class RNSVGDefsManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1058: error: cannot find symbol
+        implements RNSVGSymbolManagerInterface<SymbolView> {
+                   ^
+    symbol:   class RNSVGSymbolManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1098: error: cannot find symbol
+        implements RNSVGPatternManagerInterface<PatternView> {
+                   ^
+    symbol:   class RNSVGPatternManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1173: error: cannot find symbol
+        implements RNSVGMaskManagerInterface<MaskView> {
+                   ^
+    symbol:   class RNSVGMaskManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1218: error: cannot find symbol
+        implements RNSVGForeignObjectManagerInterface<ForeignObjectView> {
+                   ^
+    symbol:   class RNSVGForeignObjectManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1248: error: cannot find symbol
+        implements RNSVGMarkerManagerInterface<MarkerView> {
+                   ^
+    symbol:   class RNSVGMarkerManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1318: error: cannot find symbol
+        implements RNSVGLinearGradientManagerInterface<LinearGradientView> {
+                   ^
+    symbol:   class RNSVGLinearGradientManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1364: error: cannot find symbol
+        implements RNSVGRadialGradientManagerInterface<RadialGradientView> {
+                   ^
+    symbol:   class RNSVGRadialGradientManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1420: error: cannot find symbol
+        implements RNSVGFilterManagerInterface<FilterView> {
+                   ^
+    symbol:   class RNSVGFilterManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1491: error: cannot find symbol
+        implements RNSVGFeBlendManagerInterface<FeBlendView> {
+                   ^
+    symbol:   class RNSVGFeBlendManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1516: error: cannot find symbol
+        implements RNSVGFeColorMatrixManagerInterface<FeColorMatrixView> {
+                   ^
+    symbol:   class RNSVGFeColorMatrixManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1541: error: cannot find symbol
+        implements RNSVGFeCompositeManagerInterface<FeCompositeView> {
+                   ^
+    symbol:   class RNSVGFeCompositeManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1586: error: cannot find symbol
+        implements RNSVGFeFloodManagerInterface<FeFloodView> {
+                   ^
+    symbol:   class RNSVGFeFloodManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1610: error: cannot find symbol
+        implements RNSVGFeGaussianBlurManagerInterface<FeGaussianBlurView> {
+                   ^
+    symbol:   class RNSVGFeGaussianBlurManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1640: error: cannot find symbol
+        implements RNSVGFeMergeManagerInterface<FeMergeView> {
+                   ^
+    symbol:   class RNSVGFeMergeManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1655: error: cannot find symbol
+        implements RNSVGFeOffsetManagerInterface<FeOffsetView> {
+                   ^
+    symbol:   class RNSVGFeOffsetManagerInterface
+    location: class RenderableViewManager<T>
+    where T is a type-variable:
+      T extends RenderableView declared in class RenderableViewManager
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:25: error: cannot find symbol
+  import com.facebook.react.viewmanagers.RNSVGSvgViewAndroidManagerInterface;
+                                        ^
+    symbol:   class RNSVGSvgViewAndroidManagerInterface
+    location: package com.facebook.react.viewmanagers
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:39: error: cannot find symbol
+      implements RNSVGSvgViewAndroidManagerInterface<SvgView> {
+                 ^
+    symbol: class RNSVGSvgViewAndroidManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGCircleManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGCircleManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGCircleManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                     ^
+    symbol: class RNSVGCircleManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGClipPathManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGClipPathManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGClipPathManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                       ^
+    symbol: class RNSVGClipPathManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGDefsManagerDelegate.java:20: error: cannot find symbol
+  public class RNSVGDefsManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGDefsManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+    symbol: class RNSVGDefsManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGEllipseManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGEllipseManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGEllipseManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                      ^
+    symbol: class RNSVGEllipseManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeBlendManagerDelegate.java:20: error: cannot find symbol
+  public class RNSVGFeBlendManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeBlendManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                      ^
+    symbol: class RNSVGFeBlendManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeColorMatrixManagerDelegate.java:21: error: cannot find symbol
+  public class RNSVGFeColorMatrixManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeColorMatrixManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                            ^
+    symbol: class RNSVGFeColorMatrixManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeCompositeManagerDelegate.java:20: error: cannot find symbol
+  public class RNSVGFeCompositeManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeCompositeManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                          ^
+    symbol: class RNSVGFeCompositeManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeFloodManagerDelegate.java:20: error: cannot find symbol
+  public class RNSVGFeFloodManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeFloodManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                      ^
+    symbol: class RNSVGFeFloodManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeGaussianBlurManagerDelegate.java:20: error: cannot find symbol
+  public class RNSVGFeGaussianBlurManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeGaussianBlurManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                             ^
+    symbol: class RNSVGFeGaussianBlurManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeMergeManagerDelegate.java:21: error: cannot find symbol
+  public class RNSVGFeMergeManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeMergeManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                      ^
+    symbol: class RNSVGFeMergeManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeOffsetManagerDelegate.java:20: error: cannot find symbol
+  public class RNSVGFeOffsetManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeOffsetManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                       ^
+    symbol: class RNSVGFeOffsetManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFilterManagerDelegate.java:20: error: cannot find symbol
+  public class RNSVGFilterManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFilterManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                     ^
+    symbol: class RNSVGFilterManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGForeignObjectManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGForeignObjectManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGForeignObjectManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                            ^
+    symbol: class RNSVGForeignObjectManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGGroupManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGGroupManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGGroupManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                    ^
+    symbol: class RNSVGGroupManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGImageManagerDelegate.java:23: error: cannot find symbol
+  public class RNSVGImageManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGImageManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                    ^
+    symbol: class RNSVGImageManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGLinearGradientManagerDelegate.java:21: error: cannot find symbol
+  public class RNSVGLinearGradientManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGLinearGradientManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                             ^
+    symbol: class RNSVGLinearGradientManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGLineManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGLineManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGLineManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+    symbol: class RNSVGLineManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGMarkerManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGMarkerManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGMarkerManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                     ^
+    symbol: class RNSVGMarkerManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGMaskManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGMaskManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGMaskManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+    symbol: class RNSVGMaskManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGPathManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGPathManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGPathManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+    symbol: class RNSVGPathManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGPatternManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGPatternManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGPatternManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                      ^
+    symbol: class RNSVGPatternManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGRadialGradientManagerDelegate.java:21: error: cannot find symbol
+  public class RNSVGRadialGradientManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGRadialGradientManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                             ^
+    symbol: class RNSVGRadialGradientManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGRectManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGRectManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGRectManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+    symbol: class RNSVGRectManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGSvgViewAndroidManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGSvgViewAndroidManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGSvgViewAndroidManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                             ^
+    symbol: class RNSVGSvgViewAndroidManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGSymbolManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGSymbolManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGSymbolManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                     ^
+    symbol: class RNSVGSymbolManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGTextManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGTextManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGTextManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+    symbol: class RNSVGTextManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGTextPathManagerDelegate.java:22: error: cannot find symbol
+  public class RNSVGTextPathManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGTextPathManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                       ^
+    symbol: class RNSVGTextPathManagerInterface
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:801: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:103: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:109: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:115: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:121: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:127: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:143: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:149: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:169: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:174: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:179: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:184: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:189: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:194: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:199: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:204: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:209: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:214: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:219: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  Note: Some input files use or override a deprecated API.
+  Note: Recompile with -Xlint:deprecation for details.
+  Note: Some input files use unchecked or unsafe operations.
+  Note: Recompile with -Xlint:unchecked for details.
+  100 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':react-native-svg:compileDebugJavaWithJavac'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:130)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:293)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:128)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:40)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler output below.
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:89: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGCircleManagerInterface;
+                                      ^
+  symbol:   class RNSVGCircleManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:91: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGClipPathManagerInterface;
+                                      ^
+  symbol:   class RNSVGClipPathManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:93: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGDefsManagerInterface;
+                                      ^
+  symbol:   class RNSVGDefsManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:95: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGEllipseManagerInterface;
+                                      ^
+  symbol:   class RNSVGEllipseManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:97: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeBlendManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeBlendManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:99: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeColorMatrixManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeColorMatrixManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:101: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeCompositeManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeCompositeManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:103: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeFloodManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeFloodManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:105: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeGaussianBlurManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeGaussianBlurManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:107: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeMergeManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeMergeManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:109: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFeOffsetManagerInterface;
+                                      ^
+  symbol:   class RNSVGFeOffsetManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:111: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGFilterManagerInterface;
+                                      ^
+  symbol:   class RNSVGFilterManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:113: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGForeignObjectManagerInterface;
+                                      ^
+  symbol:   class RNSVGForeignObjectManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:115: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGGroupManagerInterface;
+                                      ^
+  symbol:   class RNSVGGroupManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:117: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGImageManagerInterface;
+                                      ^
+  symbol:   class RNSVGImageManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:119: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGLineManagerInterface;
+                                      ^
+  symbol:   class RNSVGLineManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:121: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGLinearGradientManagerInterface;
+                                      ^
+  symbol:   class RNSVGLinearGradientManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:123: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGMarkerManagerInterface;
+                                      ^
+  symbol:   class RNSVGMarkerManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:125: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGMaskManagerInterface;
+                                      ^
+  symbol:   class RNSVGMaskManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:127: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGPathManagerInterface;
+                                      ^
+  symbol:   class RNSVGPathManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:129: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGPatternManagerInterface;
+                                      ^
+  symbol:   class RNSVGPatternManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:131: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGRadialGradientManagerInterface;
+                                      ^
+  symbol:   class RNSVGRadialGradientManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:133: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGRectManagerInterface;
+                                      ^
+  symbol:   class RNSVGRectManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:135: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGSymbolManagerInterface;
+                                      ^
+  symbol:   class RNSVGSymbolManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:139: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGTextManagerInterface;
+                                      ^
+  symbol:   class RNSVGTextManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:141: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGTextPathManagerInterface;
+                                      ^
+  symbol:   class RNSVGTextPathManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:643: error: cannot find symbol
+      implements RNSVGGroupManagerInterface<GroupView> {
+                 ^
+  symbol:   class RNSVGGroupManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:653: error: cannot find symbol
+      implements RNSVGPathManagerInterface<PathView> {
+                 ^
+  symbol:   class RNSVGPathManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:738: error: cannot find symbol
+      implements RNSVGTextManagerInterface<TextView> {
+                 ^
+  symbol:   class RNSVGTextManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:773: error: cannot find symbol
+      implements RNSVGTextPathManagerInterface<TextPathView> {
+                 ^
+  symbol:   class RNSVGTextPathManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:823: error: cannot find symbol
+      implements RNSVGImageManagerInterface<ImageView> {
+                 ^
+  symbol:   class RNSVGImageManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:874: error: cannot find symbol
+      implements RNSVGCircleManagerInterface<CircleView> {
+                 ^
+  symbol:   class RNSVGCircleManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:899: error: cannot find symbol
+      implements RNSVGEllipseManagerInterface<EllipseView> {
+                 ^
+  symbol:   class RNSVGEllipseManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:929: error: cannot find symbol
+      implements RNSVGLineManagerInterface<LineView> {
+                 ^
+  symbol:   class RNSVGLineManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:960: error: cannot find symbol
+      implements RNSVGRectManagerInterface<RectView> {
+                 ^
+  symbol:   class RNSVGRectManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1001: error: cannot find symbol
+      implements RNSVGClipPathManagerInterface<ClipPathView> {
+                 ^
+  symbol:   class RNSVGClipPathManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1011: error: cannot find symbol
+      implements RNSVGDefsManagerInterface<DefsView> {
+                 ^
+  symbol:   class RNSVGDefsManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1058: error: cannot find symbol
+      implements RNSVGSymbolManagerInterface<SymbolView> {
+                 ^
+  symbol:   class RNSVGSymbolManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1098: error: cannot find symbol
+      implements RNSVGPatternManagerInterface<PatternView> {
+                 ^
+  symbol:   class RNSVGPatternManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1173: error: cannot find symbol
+      implements RNSVGMaskManagerInterface<MaskView> {
+                 ^
+  symbol:   class RNSVGMaskManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1218: error: cannot find symbol
+      implements RNSVGForeignObjectManagerInterface<ForeignObjectView> {
+                 ^
+  symbol:   class RNSVGForeignObjectManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1248: error: cannot find symbol
+      implements RNSVGMarkerManagerInterface<MarkerView> {
+                 ^
+  symbol:   class RNSVGMarkerManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1318: error: cannot find symbol
+      implements RNSVGLinearGradientManagerInterface<LinearGradientView> {
+                 ^
+  symbol:   class RNSVGLinearGradientManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1364: error: cannot find symbol
+      implements RNSVGRadialGradientManagerInterface<RadialGradientView> {
+                 ^
+  symbol:   class RNSVGRadialGradientManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1420: error: cannot find symbol
+      implements RNSVGFilterManagerInterface<FilterView> {
+                 ^
+  symbol:   class RNSVGFilterManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1491: error: cannot find symbol
+      implements RNSVGFeBlendManagerInterface<FeBlendView> {
+                 ^
+  symbol:   class RNSVGFeBlendManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1516: error: cannot find symbol
+      implements RNSVGFeColorMatrixManagerInterface<FeColorMatrixView> {
+                 ^
+  symbol:   class RNSVGFeColorMatrixManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1541: error: cannot find symbol
+      implements RNSVGFeCompositeManagerInterface<FeCompositeView> {
+                 ^
+  symbol:   class RNSVGFeCompositeManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1586: error: cannot find symbol
+      implements RNSVGFeFloodManagerInterface<FeFloodView> {
+                 ^
+  symbol:   class RNSVGFeFloodManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1610: error: cannot find symbol
+      implements RNSVGFeGaussianBlurManagerInterface<FeGaussianBlurView> {
+                 ^
+  symbol:   class RNSVGFeGaussianBlurManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1640: error: cannot find symbol
+      implements RNSVGFeMergeManagerInterface<FeMergeView> {
+                 ^
+  symbol:   class RNSVGFeMergeManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:1655: error: cannot find symbol
+      implements RNSVGFeOffsetManagerInterface<FeOffsetView> {
+                 ^
+  symbol:   class RNSVGFeOffsetManagerInterface
+  location: class RenderableViewManager<T>
+  where T is a type-variable:
+    T extends RenderableView declared in class RenderableViewManager
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:25: error: cannot find symbol
+import com.facebook.react.viewmanagers.RNSVGSvgViewAndroidManagerInterface;
+                                      ^
+  symbol:   class RNSVGSvgViewAndroidManagerInterface
+  location: package com.facebook.react.viewmanagers
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:39: error: cannot find symbol
+    implements RNSVGSvgViewAndroidManagerInterface<SvgView> {
+               ^
+  symbol: class RNSVGSvgViewAndroidManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGCircleManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGCircleManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGCircleManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+  symbol: class RNSVGCircleManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGClipPathManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGClipPathManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGClipPathManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                     ^
+  symbol: class RNSVGClipPathManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGDefsManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGDefsManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGDefsManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                 ^
+  symbol: class RNSVGDefsManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGEllipseManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGEllipseManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGEllipseManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                    ^
+  symbol: class RNSVGEllipseManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeBlendManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGFeBlendManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeBlendManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                    ^
+  symbol: class RNSVGFeBlendManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeColorMatrixManagerDelegate.java:21: error: cannot find symbol
+public class RNSVGFeColorMatrixManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeColorMatrixManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                          ^
+  symbol: class RNSVGFeColorMatrixManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeCompositeManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGFeCompositeManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeCompositeManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                        ^
+  symbol: class RNSVGFeCompositeManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeFloodManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGFeFloodManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeFloodManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                    ^
+  symbol: class RNSVGFeFloodManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeGaussianBlurManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGFeGaussianBlurManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeGaussianBlurManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                           ^
+  symbol: class RNSVGFeGaussianBlurManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeMergeManagerDelegate.java:21: error: cannot find symbol
+public class RNSVGFeMergeManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeMergeManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                    ^
+  symbol: class RNSVGFeMergeManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFeOffsetManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGFeOffsetManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFeOffsetManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                     ^
+  symbol: class RNSVGFeOffsetManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGFilterManagerDelegate.java:20: error: cannot find symbol
+public class RNSVGFilterManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGFilterManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+  symbol: class RNSVGFilterManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGForeignObjectManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGForeignObjectManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGForeignObjectManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                          ^
+  symbol: class RNSVGForeignObjectManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGGroupManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGGroupManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGGroupManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                  ^
+  symbol: class RNSVGGroupManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGImageManagerDelegate.java:23: error: cannot find symbol
+public class RNSVGImageManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGImageManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                  ^
+  symbol: class RNSVGImageManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGLinearGradientManagerDelegate.java:21: error: cannot find symbol
+public class RNSVGLinearGradientManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGLinearGradientManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                           ^
+  symbol: class RNSVGLinearGradientManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGLineManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGLineManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGLineManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                 ^
+  symbol: class RNSVGLineManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGMarkerManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGMarkerManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGMarkerManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+  symbol: class RNSVGMarkerManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGMaskManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGMaskManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGMaskManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                 ^
+  symbol: class RNSVGMaskManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGPathManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGPathManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGPathManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                 ^
+  symbol: class RNSVGPathManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGPatternManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGPatternManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGPatternManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                    ^
+  symbol: class RNSVGPatternManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGRadialGradientManagerDelegate.java:21: error: cannot find symbol
+public class RNSVGRadialGradientManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGRadialGradientManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                           ^
+  symbol: class RNSVGRadialGradientManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGRectManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGRectManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGRectManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                 ^
+  symbol: class RNSVGRectManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGSvgViewAndroidManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGSvgViewAndroidManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGSvgViewAndroidManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                           ^
+  symbol: class RNSVGSvgViewAndroidManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGSymbolManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGSymbolManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGSymbolManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                   ^
+  symbol: class RNSVGSymbolManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGTextManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGTextManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGTextManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                 ^
+  symbol: class RNSVGTextManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\build\generated\source\codegen\java\com\facebook\react\viewmanagers\RNSVGTextPathManagerDelegate.java:22: error: cannot find symbol
+public class RNSVGTextPathManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGTextPathManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+                                                                                                                     ^
+  symbol: class RNSVGTextPathManagerInterface
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\RenderableViewManager.java:801: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:103: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:109: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:115: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:121: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:127: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:143: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:149: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:169: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:174: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:179: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:184: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:189: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:194: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:199: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:204: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:209: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:214: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+C:\DESARROLLOS_NUEVOS\FyttsaTV-APK\FyttsaTV\node_modules\react-native-svg\android\src\main\java\com\horcrux\svg\SvgViewManager.java:219: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+100 errors
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:89)
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:50)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.delegateAndHandleErrors(NormalizingJavaCompiler.java:98)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.ModuleApplicationNameWritingCompiler.execute(ModuleApplicationNameWritingCompiler.java:46)
+	at org.gradle.api.internal.tasks.compile.ModuleApplicationNameWritingCompiler.execute(ModuleApplicationNameWritingCompiler.java:36)
+	at org.gradle.jvm.toolchain.internal.DefaultToolchainJavaCompiler.execute(DefaultToolchainJavaCompiler.java:57)
+	at org.gradle.api.tasks.compile.JavaCompile.lambda$createToolchainCompiler$3(JavaCompile.java:206)
+	at org.gradle.api.internal.tasks.compile.CleaningJavaCompiler.execute(CleaningJavaCompiler.java:53)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalCompilerFactory.lambda$createRebuildAllCompiler$0(IncrementalCompilerFactory.java:55)
+	at org.gradle.api.internal.tasks.compile.incremental.SelectiveCompiler.execute(SelectiveCompiler.java:70)
+	at org.gradle.api.internal.tasks.compile.incremental.SelectiveCompiler.execute(SelectiveCompiler.java:44)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalResultStoringCompiler.execute(IncrementalResultStoringCompiler.java:66)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalResultStoringCompiler.execute(IncrementalResultStoringCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler$1.call(CompileJavaBuildOperationReportingCompiler.java:64)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler$1.call(CompileJavaBuildOperationReportingCompiler.java:48)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler.execute(CompileJavaBuildOperationReportingCompiler.java:48)
+	at org.gradle.api.tasks.compile.JavaCompile.performCompilation(JavaCompile.java:224)
+	at org.gradle.api.tasks.compile.JavaCompile.performIncrementalCompilation(JavaCompile.java:165)
+	at org.gradle.api.tasks.compile.JavaCompile.compile(JavaCompile.java:150)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.doExecute(IncrementalTaskAction.java:45)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.execute(IncrementalTaskAction.java:26)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:244)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:30)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:27)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:48)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:229)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:212)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:195)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:162)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:67)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:37)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:40)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:29)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:75)
+	at org.gradle.internal.Either$Right.fold(Either.java:175)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:65)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:36)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:107)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:56)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:64)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:43)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:125)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:61)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:36)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:289)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:48)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:35)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:61)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:127)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:40)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:54)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 15s
+97 actionable tasks: 3 executed, 94 up-to-date
